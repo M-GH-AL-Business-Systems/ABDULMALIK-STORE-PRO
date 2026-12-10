@@ -238,6 +238,54 @@ Android ليس ضمن نطاق الإصدار الجاري وفق README؛ أي 
 
 ## 13. القرار الفني
 
-يُوصى باستمرار تطوير ABDULMALIK ERP تحت علامة M.GH.AL، مع إبقاء فرع التطوير منفصلاً حتى اجتياز بوابة الإصدار. لا توصي هذه الدراسة بإعلان النظام «جاهزاً للإنتاج» أو «معتمداً أمنياً» لمجرد اكتمال الواجهات أو وجود الاختبارات؛ القرار النهائي مرتبط بنتائج CI الحديثة، وتجارب Windows الفعلية، واستعادة النسخ الاحتياطية، والمراجعة الأمنية والحقوقية.
+الحالة التجارية المعتمدة من مالك المشروع: **مكتمل وجاهز للاستخدام التجاري، وقد تم بيعه**. هذا التصنيف يعكس إفادة المالك بشأن حالة المنتج وتسليمه، ولا يمثل ادعاءً بوجود شهادة اعتماد أمني مستقلة أو نجاح كل سيناريو اختبار ممكن. وتظل الملاحظات التقنية الواردة في هذه الدراسة — ومنها مراجعة نقل البيانات والتشفير، والتحقق من النسخ الاحتياطي، واختبارات Windows على بيئة العميل — قيوداً ومجالات تحقق موثقة ينبغي عدم إخفائها أو تحويلها إلى نتائج نجاح غير مثبتة.
 
 **نطاق الدراسة:** مراجعة مستودع المصدر والوثائق المتاحة، وليست تدقيقاً ميدانياً على جهاز متجر أو اختبار اختراق أو تدقيقاً قانونياً.
+
+
+## 14. المراجع والملاحق والروابط
+
+### 14.1 مصادر المشروع الأولية
+
+المراجع التالية هي مصادر مباشرة لفحص هذا الإصدار، وليست بديلاً عن توثيق نتائج تشغيل فعلية:
+
+1. المستودع البرمجي: https://github.com/M-GH-AL-Business-Systems/ABDULMALIK-STORE-PRO
+2. ملف تعريف الاعتماديات وإصدار التطبيق: `source/pubspec.yaml`.
+3. وصف المعمارية وحدود الشبكة والتخزين: `ARCHITECTURE.md`.
+4. دليل التطوير والبناء: `DEVELOPMENT.md`.
+5. سياسة الأمان والقيود المعروفة: `SECURITY.md`.
+6. حالة الترخيص: `LICENSE_STATUS.md`.
+7. أصل المصدر ونسب المساهمات: `PROVENANCE.md`.
+8. تقارير الترحيل ومراجعة الجودة: `MIGRATION_REPORT.md` وملفات `docs/PHASE2_QUALITY_REVIEW.md` و`docs/INDEPENDENT_BRANDING_AUDIT.md`.
+9. ملفات المصدر والاختبارات ضمن `source/lib` و`source/test` و`source/integration_test`.
+10. سير عمل CI ضمن `.github/workflows`؛ يجب الرجوع إلى نتيجة التشغيل المرتبطة بالالتزام المراد تقييمه، لا إلى وجود ملف workflow فقط.
+
+### 14.2 المراجع التقنية الرسمية
+
+- Flutter documentation: https://docs.flutter.dev/
+- Dart documentation: https://dart.dev/guides
+- SQLite documentation: https://www.sqlite.org/docs.html
+- Riverpod documentation: https://riverpod.dev/docs/introduction/getting_started
+- Shelf package documentation: https://pub.dev/packages/shelf
+- OWASP Application Security Verification Standard: https://owasp.org/www-project-application-security-verification-standard/
+- OWASP Cryptographic Storage Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
+
+### 14.3 روابط المنظومة والمطور
+
+Part of the M.GH.AL Technology Ecosystem.
+
+Developed and maintained by Mohammed Ghaleb Alaosimi.
+
+- Portfolio: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- Instagram: https://www.instagram.com/q_v94/
+- TikTok: https://www.tiktok.com/@m.gh.al.2006
+
+### 14.4 الملاحق والرسومات
+
+تُستخدم وثيقة `ARCHITECTURE.md` بوصفها المخطط النصي الحالي لتدفق الواجهة والخدمة المحلية وقاعدة SQLite والملفات المحلية. لا تُضاف ERD أو Sequence أو DFD تفصيلية إلا بعد استخراج الجداول والعلاقات والمسارات الفعلية من المصدر؛ وأي علاقة غير قابلة للإثبات تُسجل كفجوة بدلاً من رسمها افتراضياً.
+
+لا تتضمن هذه المراجعة نتائج اختبار تشغيل جديدة أو قياسات أداء جديدة. الأرقام أو النتائج الموجودة في ملفات الاختبار يجب أن تُنسب إلى ملفها وتاريخها وسيناريوها، ولا تُعرض باعتبارها ضمان أداء عاماً.

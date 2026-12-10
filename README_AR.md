@@ -86,3 +86,19 @@ powershell -ExecutionPolicy Bypass -File .\tool\build_release.ps1
 - [المصدر ونسب المساهمة](PROVENANCE.md)
 - [حالة الترخيص](LICENSE_STATUS.md)
 - [تقرير تجهيز النسخة المستقلة](MIGRATION_REPORT.md)
+
+## الانتماء إلى المنظومة التقنية
+
+Part of the M.GH.AL Technology Ecosystem.
+
+Developed and maintained by Mohammed Ghaleb Alaosimi.
+
+- Portfolio: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- Instagram: https://www.instagram.com/q_v94/
+- TikTok: https://www.tiktok.com/@m.gh.al.2006
+
+تبقى هوية منتج ABDULMALIK ERP واسمه وشعاره وواجهته مستقلة. ولا يغيّر الانتماء إلى المنظومة الأم ملكية الكود أو نسب المساهمين أو التزامات تراخيص المكونات الخارجية.

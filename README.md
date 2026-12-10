@@ -111,3 +111,19 @@ No open-source license file was present in the inspected upstream snapshot. See 
 - [Independent migration report](MIGRATION_REPORT.md)
 - [Comprehensive technical study](docs/COMPREHENSIVE_PROJECT_STUDY.md)
 - [Accessories module and progress](docs/ACCESSORIES_AND_PROGRESS.md)
+
+## M.GH.AL Technology Ecosystem
+
+Part of the M.GH.AL Technology Ecosystem.
+
+Developed and maintained by Mohammed Ghaleb Alaosimi.
+
+- Portfolio: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- Instagram: https://www.instagram.com/q_v94/
+- TikTok: https://www.tiktok.com/@m.gh.al.2006
+
+The ABDULMALIK ERP product identity, logo, interface, and product-specific documentation remain independent. Ecosystem affiliation does not replace the product name or change source-code ownership, contributor attribution, or third-party license obligations.
