@@ -31,3 +31,19 @@ The script runs dependency restoration, static analysis, tests, Windows release 
 Test backup/restore before production use, keep the host on a trusted LAN, do not expose the local HTTP service publicly, and never commit credentials or signing keys. Read [SECURITY.md](SECURITY.md), [ARCHITECTURE.md](ARCHITECTURE.md), and [PROVENANCE.md](PROVENANCE.md).
 
 Product branding does not replace or erase source-code authorship. No open-source license was found in the inspected upstream snapshot; see [LICENSE_STATUS.md](LICENSE_STATUS.md).
+
+## M.GH.AL Technology Ecosystem
+
+Part of the M.GH.AL Technology Ecosystem.
+
+Developed and maintained by Mohammed Ghaleb Alaosimi.
+
+- Portfolio: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
+- Instagram: https://www.instagram.com/q_v94/
+- TikTok: https://www.tiktok.com/@m.gh.al.2006
+
+The ABDULMALIK ERP product identity, logo, interface, and product-specific documentation remain independent. Ecosystem affiliation does not replace the product name or change source-code ownership, contributor attribution, or third-party license obligations.
